@@ -1,0 +1,626 @@
+{
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_metrics_batch.json": {
+    "mtime": 1796531329.999211,
+    "seen": 1796531883.5031848,
+    "ast_hash": "8375342c0520f2baac06d5c26d0ae987",
+    "semantic_hash": "8375342c0520f2baac06d5c26d0ae987"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/h100.json": {
+    "mtime": 1796531329.999211,
+    "seen": 1796531883.5031943,
+    "ast_hash": "84e9cdfe301d197c6cd3ff1fd7cc5fb5",
+    "semantic_hash": "84e9cdfe301d197c6cd3ff1fd7cc5fb5"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/h200.json": {
+    "mtime": 1796531330.005211,
+    "seen": 1796531883.5031993,
+    "ast_hash": "d9bdd8f1a8628dacd04f7f0094d4d71b",
+    "semantic_hash": "d9bdd8f1a8628dacd04f7f0094d4d71b"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/lesson02/devlab-h100-2026-11-16.json": {
+    "mtime": 1796531330.005211,
+    "seen": 1796531883.5032027,
+    "ast_hash": "4a057c6d1ca697f9a40a6453aa5c8b77",
+    "semantic_hash": "4a057c6d1ca697f9a40a6453aa5c8b77"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/lesson02/endpoint-h100-2026-11-16.json": {
+    "mtime": 1796531330.005211,
+    "seen": 1796531883.5032053,
+    "ast_hash": "e54fccd628ebf18423d3b4b4ba1b2dd2",
+    "semantic_hash": "e54fccd628ebf18423d3b4b4ba1b2dd2"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/rtx-pro-6000.json": {
+    "mtime": 1796531330.005211,
+    "seen": 1796531883.503208,
+    "ast_hash": "c228c491e4e01f20b77ae4e25cad1089",
+    "semantic_hash": "c228c491e4e01f20b77ae4e25cad1089"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/batch_inference.py": {
+    "mtime": 1796531330.007211,
+    "seen": 1796531883.5032113,
+    "ast_hash": "1ccee12bb5ebf085459e0143da9ce141",
+    "semantic_hash": "1ccee12bb5ebf085459e0143da9ce141"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/common.py": {
+    "mtime": 1796531330.007211,
+    "seen": 1796531883.5032141,
+    "ast_hash": "f05dd117b693b733a15b82eb18aacb5a",
+    "semantic_hash": "f05dd117b693b733a15b82eb18aacb5a"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/costs.py": {
+    "mtime": 1796531330.007211,
+    "seen": 1796531883.5032172,
+    "ast_hash": "708967ea15d603545e8e16b44ee415d9",
+    "semantic_hash": "708967ea15d603545e8e16b44ee415d9"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/image.py": {
+    "mtime": 1796531330.008211,
+    "seen": 1796531883.5032196,
+    "ast_hash": "2bfe5db09fc461d3cad940e91995dc1b",
+    "semantic_hash": "2bfe5db09fc461d3cad940e91995dc1b"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/models.py": {
+    "mtime": 1796531330.008211,
+    "seen": 1796531883.5032225,
+    "ast_hash": "a3df4a3cac7e1a4887b9130e1fb35558",
+    "semantic_hash": "a3df4a3cac7e1a4887b9130e1fb35558"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/share_card.py": {
+    "mtime": 1796531330.027211,
+    "seen": 1796531883.503226,
+    "ast_hash": "9ebf6a9a4330ee4c6b7a4f489489094b",
+    "semantic_hash": "9ebf6a9a4330ee4c6b7a4f489489094b"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/module.yaml": {
+    "mtime": 1796531330.027211,
+    "seen": 1796531883.5032282,
+    "ast_hash": "d0df57d1620582df00b3bdeca1ffb3f1",
+    "semantic_hash": "d0df57d1620582df00b3bdeca1ffb3f1"
+  },
+  "02-multi-agent-media-workflows/code/agent_utils.py": {
+    "mtime": 1796531330.032211,
+    "seen": 1796531883.5032296,
+    "ast_hash": "dc712220eb9d308e77132fbf1a21a1c7",
+    "semantic_hash": "dc712220eb9d308e77132fbf1a21a1c7"
+  },
+  "02-multi-agent-media-workflows/code/gen.py": {
+    "mtime": 1796531330.032211,
+    "seen": 1796531883.5032313,
+    "ast_hash": "3a2d9088760c8aa5782327bbce2498c1",
+    "semantic_hash": "3a2d9088760c8aa5782327bbce2498c1"
+  },
+  "02-multi-agent-media-workflows/code/gpu_utils.py": {
+    "mtime": 1796531330.032211,
+    "seen": 1796531883.5032327,
+    "ast_hash": "0c76c4a3d5bf3a7a6ac2596d584b4081",
+    "semantic_hash": "0c76c4a3d5bf3a7a6ac2596d584b4081"
+  },
+  "02-multi-agent-media-workflows/code/job_gen.py": {
+    "mtime": 1796531330.032211,
+    "seen": 1796531883.5032341,
+    "ast_hash": "45f20cdcab158bbf09107d43c5e300a7",
+    "semantic_hash": "45f20cdcab158bbf09107d43c5e300a7"
+  },
+  "02-multi-agent-media-workflows/module.yaml": {
+    "mtime": 1796531330.032211,
+    "seen": 1796531883.5032356,
+    "ast_hash": "dac936ee1de7b4b07b627e59fba995e0",
+    "semantic_hash": "dac936ee1de7b4b07b627e59fba995e0"
+  },
+  "03-batch-media-generation-at-scale/module.yaml": {
+    "mtime": 1796531330.033211,
+    "seen": 1796531883.5032368,
+    "ast_hash": "35f4798c92c5c7ab3625139f81534ee9",
+    "semantic_hash": "35f4798c92c5c7ab3625139f81534ee9"
+  },
+  "04-evaluation-observability-production/module.yaml": {
+    "mtime": 1796531330.033211,
+    "seen": 1796531883.5032384,
+    "ast_hash": "c330315f377b0414295599dfc4e547c2",
+    "semantic_hash": "c330315f377b0414295599dfc4e547c2"
+  },
+  "cohorts/2026/cohort.yaml": {
+    "mtime": 1796531330.034211,
+    "seen": 1796531883.5032399,
+    "ast_hash": "b68272f0941b5bcf6e824c66521bbac6",
+    "semantic_hash": "b68272f0941b5bcf6e824c66521bbac6"
+  },
+  "cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.yaml": {
+    "mtime": 1796531330.034211,
+    "seen": 1796531883.5032413,
+    "ast_hash": "54cf4a16e3feb66665638122d44401bc",
+    "semantic_hash": "54cf4a16e3feb66665638122d44401bc"
+  },
+  "cohorts/2026/homework/02-multi-agent-media-workflows/homework.yaml": {
+    "mtime": 1796531330.034211,
+    "seen": 1796531883.503243,
+    "ast_hash": "59eae8c178da104864ef9465e9f99fc6",
+    "semantic_hash": "59eae8c178da104864ef9465e9f99fc6"
+  },
+  "cohorts/2026/homework/03-batch-media-generation-at-scale/homework.yaml": {
+    "mtime": 1796531330.035211,
+    "seen": 1796531883.5032446,
+    "ast_hash": "3ce7be7a4f30b36972464dd4325955df",
+    "semantic_hash": "3ce7be7a4f30b36972464dd4325955df"
+  },
+  "cohorts/2026/review_criteria/mediagen-capstone.yaml": {
+    "mtime": 1796531330.035211,
+    "seen": 1796531883.5032458,
+    "ast_hash": "1ae9fe92775bf4080cb4753a56cf1071",
+    "semantic_hash": "1ae9fe92775bf4080cb4753a56cf1071"
+  },
+  "course.yaml": {
+    "mtime": 1796531330.035211,
+    "seen": 1796531883.5032473,
+    "ast_hash": "7cb93bf3effbadc76076da566c43da7e",
+    "semantic_hash": "7cb93bf3effbadc76076da566c43da7e"
+  },
+  "examples/mediafactory/applications/_template/application.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.503249,
+    "ast_hash": "e8095a875b560e14d450ccda4c89fb11",
+    "semantic_hash": "e8095a875b560e14d450ccda4c89fb11"
+  },
+  "examples/mediafactory/applications/_template/prompts.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.5032501,
+    "ast_hash": "e8c8c787db60a31e4b94d45acc80d3d0",
+    "semantic_hash": "e8c8c787db60a31e4b94d45acc80d3d0"
+  },
+  "examples/mediafactory/applications/_template/rubric.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.5032516,
+    "ast_hash": "272f963f254e7368d341791c91b59310",
+    "semantic_hash": "272f963f254e7368d341791c91b59310"
+  },
+  "examples/mediafactory/applications/product_ad/application.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.503253,
+    "ast_hash": "6b157dde12082d564d606b003add1335",
+    "semantic_hash": "6b157dde12082d564d606b003add1335"
+  },
+  "examples/mediafactory/applications/product_ad/prompts.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.5032542,
+    "ast_hash": "962bb8748900d34246bac1b4d1f7c47f",
+    "semantic_hash": "962bb8748900d34246bac1b4d1f7c47f"
+  },
+  "examples/mediafactory/applications/product_ad/rubric.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.5032558,
+    "ast_hash": "b3b6884a944919d7dc0bcd0e22b65f92",
+    "semantic_hash": "b3b6884a944919d7dc0bcd0e22b65f92"
+  },
+  "examples/mediafactory/applications/storybook/application.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.503257,
+    "ast_hash": "0f4f111c27f1528f62aecebbcc66874b",
+    "semantic_hash": "0f4f111c27f1528f62aecebbcc66874b"
+  },
+  "examples/mediafactory/applications/storybook/prompts.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.5032587,
+    "ast_hash": "9d749770b76145dde4cf32f99fef7add",
+    "semantic_hash": "9d749770b76145dde4cf32f99fef7add"
+  },
+  "examples/mediafactory/applications/storybook/rubric.yaml": {
+    "mtime": 1796531330.036211,
+    "seen": 1796531883.50326,
+    "ast_hash": "842275b8eceec9564625e5a55f3b9655",
+    "semantic_hash": "842275b8eceec9564625e5a55f3b9655"
+  },
+  "examples/mediafactory/config/lora_config.yaml": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032613,
+    "ast_hash": "e8e6b0371296c02abdf7c015d455f298",
+    "semantic_hash": "e8e6b0371296c02abdf7c015d455f298"
+  },
+  "examples/mediafactory/config/models.yaml": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032628,
+    "ast_hash": "b05e6a08ce65df571b39f8c6c76f813e",
+    "semantic_hash": "b05e6a08ce65df571b39f8c6c76f813e"
+  },
+  "examples/mediafactory/src/mediafactory/__init__.py": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032642,
+    "ast_hash": "3161e4bdfbc4e0442c5310e8fd52220e",
+    "semantic_hash": "3161e4bdfbc4e0442c5310e8fd52220e"
+  },
+  "examples/mediafactory/src/mediafactory/cli.py": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032656,
+    "ast_hash": "d017d3767a79f4ee4574ad2107223630",
+    "semantic_hash": "d017d3767a79f4ee4574ad2107223630"
+  },
+  "examples/mediafactory/src/mediafactory/config.py": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.503267,
+    "ast_hash": "bd202acdd78b5485a8ecf3edf11fc0d5",
+    "semantic_hash": "bd202acdd78b5485a8ecf3edf11fc0d5"
+  },
+  "examples/mediafactory/src/mediafactory/core/__init__.py": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032682,
+    "ast_hash": "2c7c96faeaceb88245be6e221b5e5352",
+    "semantic_hash": "2c7c96faeaceb88245be6e221b5e5352"
+  },
+  "examples/mediafactory/src/mediafactory/core/cost.py": {
+    "mtime": 1796531330.037211,
+    "seen": 1796531883.5032697,
+    "ast_hash": "5f3cda2331c1adf6e221eb9f8ed935c1",
+    "semantic_hash": "5f3cda2331c1adf6e221eb9f8ed935c1"
+  },
+  "examples/mediafactory/src/mediafactory/core/events.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.503271,
+    "ast_hash": "22b1575b125e92627b41a7e5d6897852",
+    "semantic_hash": "22b1575b125e92627b41a7e5d6897852"
+  },
+  "examples/mediafactory/src/mediafactory/core/result.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032735,
+    "ast_hash": "69043e2443bbcab5896c471218839756",
+    "semantic_hash": "69043e2443bbcab5896c471218839756"
+  },
+  "examples/mediafactory/src/mediafactory/core/spec.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.503275,
+    "ast_hash": "ba0d769145c3f448d1d809e6c110be20",
+    "semantic_hash": "ba0d769145c3f448d1d809e6c110be20"
+  },
+  "examples/mediafactory/src/mediafactory/core/storage.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032763,
+    "ast_hash": "dfdf28ca242e94cdbbbfbfef26dbfb3f",
+    "semantic_hash": "dfdf28ca242e94cdbbbfbfef26dbfb3f"
+  },
+  "examples/mediafactory/src/mediafactory/ops.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032778,
+    "ast_hash": "01b722ce1eb8bf04bb0a5bcf4aa94c50",
+    "semantic_hash": "01b722ce1eb8bf04bb0a5bcf4aa94c50"
+  },
+  "examples/mediafactory/src/mediafactory/profile/__init__.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032792,
+    "ast_hash": "b5d198fa57d0f34431c10653745aaf79",
+    "semantic_hash": "b5d198fa57d0f34431c10653745aaf79"
+  },
+  "examples/mediafactory/src/mediafactory/profile/application.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032806,
+    "ast_hash": "9cd7e75d0e5d2b83d1aaf4f0763bd695",
+    "semantic_hash": "9cd7e75d0e5d2b83d1aaf4f0763bd695"
+  },
+  "examples/mediafactory/src/mediafactory/profile/records.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032818,
+    "ast_hash": "d11d5fcd144b592c8396762778a9017e",
+    "semantic_hash": "d11d5fcd144b592c8396762778a9017e"
+  },
+  "examples/mediafactory/src/mediafactory/worker/__init__.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032835,
+    "ast_hash": "4bb07f2bb893781ff697b66a0bff199b",
+    "semantic_hash": "4bb07f2bb893781ff697b66a0bff199b"
+  },
+  "examples/mediafactory/src/mediafactory/worker/adapters.py": {
+    "mtime": 1796531330.038211,
+    "seen": 1796531883.5032847,
+    "ast_hash": "fc952dd426e184ff62dc708b7e7a60d3",
+    "semantic_hash": "fc952dd426e184ff62dc708b7e7a60d3"
+  },
+  "examples/mediafactory/src/mediafactory/worker/checks.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.5032864,
+    "ast_hash": "0d36e95eb0bfd556af41eeb2a55661b4",
+    "semantic_hash": "0d36e95eb0bfd556af41eeb2a55661b4"
+  },
+  "examples/mediafactory/src/mediafactory/worker/runner.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.5032878,
+    "ast_hash": "385196cbacd035814c130d56fa2f78d6",
+    "semantic_hash": "385196cbacd035814c130d56fa2f78d6"
+  },
+  "examples/mediafactory/src/mediafactory/workflows/__init__.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.503289,
+    "ast_hash": "6055bea42d8d1ba1d2620cb1cadf0173",
+    "semantic_hash": "6055bea42d8d1ba1d2620cb1cadf0173"
+  },
+  "examples/mediafactory/src/mediafactory/workflows/batch.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.5032907,
+    "ast_hash": "e4eab8d772f987f0a6253717b529d9b3",
+    "semantic_hash": "e4eab8d772f987f0a6253717b529d9b3"
+  },
+  "examples/mediafactory/src/mediafactory/workflows/finetune.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.5032918,
+    "ast_hash": "b2992e733fed4fb943275dcb3518a207",
+    "semantic_hash": "b2992e733fed4fb943275dcb3518a207"
+  },
+  "examples/mediafactory/src/mediafactory/workflows/pipeline.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.5032935,
+    "ast_hash": "4be8cefca634868d27cc3a1baf00524a",
+    "semantic_hash": "4be8cefca634868d27cc3a1baf00524a"
+  },
+  "examples/mediafactory/src/mediafactory/workflows/tickets.py": {
+    "mtime": 1796531330.039211,
+    "seen": 1796531883.503295,
+    "ast_hash": "f5967b77aec2df02a44c392850d7c12b",
+    "semantic_hash": "f5967b77aec2df02a44c392850d7c12b"
+  },
+  "examples/mediafactory/tests/test_mediafactory.py": {
+    "mtime": 1796531330.040211,
+    "seen": 1796531883.5032961,
+    "ast_hash": "2dac04bdc4908d8edf8fea924af80a51",
+    "semantic_hash": "2dac04bdc4908d8edf8fea924af80a51"
+  },
+  "pyproject.toml": {
+    "mtime": 1796531330.081211,
+    "seen": 1796531883.5032976,
+    "ast_hash": "b4e63267a9d617f39fb762d085437e76",
+    "semantic_hash": "b4e63267a9d617f39fb762d085437e76"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/3_greeting.mp3": {
+    "mtime": 1796531329.988211,
+    "seen": 1796531883.503299,
+    "ast_hash": "7b9d97ee85a66df06f32c11e1acbefbb",
+    "semantic_hash": "7b9d97ee85a66df06f32c11e1acbefbb"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/4_jingle.mp3": {
+    "mtime": 1796531329.989211,
+    "seen": 1796531883.5033007,
+    "ast_hash": "d138959cd12607ed61a896006b6a505b",
+    "semantic_hash": "d138959cd12607ed61a896006b6a505b"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/example_runs/h100_k01_clip.mp4": {
+    "mtime": 1796531330.001211,
+    "seen": 1796531883.5033019,
+    "ast_hash": "f81c5bf5a6fb33898d28c4222e787e1b",
+    "semantic_hash": "f81c5bf5a6fb33898d28c4222e787e1b"
+  },
+  "02-multi-agent-media-workflows/assets/judge-fixtures/h100_k01_clip.mp4": {
+    "mtime": 1796531330.031211,
+    "seen": 1796531883.5033035,
+    "ast_hash": "f81c5bf5a6fb33898d28c4222e787e1b",
+    "semantic_hash": "f81c5bf5a6fb33898d28c4222e787e1b"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/01-consistency.md": {
+    "mtime": 1796531329.982211,
+    "seen": 1796551163.738603,
+    "ast_hash": "cab284722d413789bff6a736a7b10a31",
+    "semantic_hash": "cab284722d413789bff6a736a7b10a31"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/01-landscape.md": {
+    "mtime": 1796531329.982211,
+    "seen": 1796551163.738606,
+    "ast_hash": "30961a65846712ed641c72e82ad98375",
+    "semantic_hash": "30961a65846712ed641c72e82ad98375"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/02-first-generation.md": {
+    "mtime": 1796531329.982211,
+    "seen": 1796551163.738608,
+    "ast_hash": "5a38bcdd0c90779d1faf8a66d568ac76",
+    "semantic_hash": "5a38bcdd0c90779d1faf8a66d568ac76"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/03-containers.md": {
+    "mtime": 1796531329.982211,
+    "seen": 1796551163.7386093,
+    "ast_hash": "f9cdbe0e5996fbb912ce0c3f70805d11",
+    "semantic_hash": "f9cdbe0e5996fbb912ce0c3f70805d11"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/04-serving-vs-batch.md": {
+    "mtime": 1796531329.983211,
+    "seen": 1796551163.7386107,
+    "ast_hash": "31fda5779f8a5a4083438810a66bd662",
+    "semantic_hash": "31fda5779f8a5a4083438810a66bd662"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/05-measuring-costs.md": {
+    "mtime": 1796531329.983211,
+    "seen": 1796551163.7386122,
+    "ast_hash": "51c0be54d717c623290927ea4d39631a",
+    "semantic_hash": "51c0be54d717c623290927ea4d39631a"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/README.md": {
+    "mtime": 1796531329.983211,
+    "seen": 1796551163.7386138,
+    "ast_hash": "e5e1dcd013e7048e9e02cf0defdab492",
+    "semantic_hash": "e5e1dcd013e7048e9e02cf0defdab492"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/assets/fonts/OFL.txt": {
+    "mtime": 1796531330.006211,
+    "seen": 1796551163.7386153,
+    "ast_hash": "082d8cc7db39783f598b7eda8c911f9d",
+    "semantic_hash": "082d8cc7db39783f598b7eda8c911f9d"
+  },
+  "01-consistent-media-generation-on-serverless-gpus/code/docker/requirements.txt": {
+    "mtime": 1796531330.008211,
+    "seen": 1796551163.738617,
+    "ast_hash": "e9040b4bddf3c6fd4ed0866c306fe219",
+    "semantic_hash": "e9040b4bddf3c6fd4ed0866c306fe219"
+  },
+  "02-multi-agent-media-workflows/01-environment-preparation.md": {
+    "mtime": 1796531330.027211,
+    "seen": 1796551163.7386184,
+    "ast_hash": "278599fa0b67fb20b27d25e5648aa702",
+    "semantic_hash": "278599fa0b67fb20b27d25e5648aa702"
+  },
+  "02-multi-agent-media-workflows/02-agent.md": {
+    "mtime": 1796531330.028211,
+    "seen": 1796551163.7386196,
+    "ast_hash": "534adc190beb26cc8181e6da7eb53426",
+    "semantic_hash": "534adc190beb26cc8181e6da7eb53426"
+  },
+  "02-multi-agent-media-workflows/03-gpu-tools.md": {
+    "mtime": 1796531330.028211,
+    "seen": 1796551163.7386212,
+    "ast_hash": "8106c9aca8928c40653c1d0d4ab914bb",
+    "semantic_hash": "8106c9aca8928c40653c1d0d4ab914bb"
+  },
+  "02-multi-agent-media-workflows/04-judge-loop.md": {
+    "mtime": 1796531330.028211,
+    "seen": 1796551163.7386227,
+    "ast_hash": "a661dec573f4f8bc1d84684f0930f975",
+    "semantic_hash": "a661dec573f4f8bc1d84684f0930f975"
+  },
+  "02-multi-agent-media-workflows/README.md": {
+    "mtime": 1796531330.028211,
+    "seen": 1796551163.7386243,
+    "ast_hash": "138b69231410ae5adf93692158e512d2",
+    "semantic_hash": "138b69231410ae5adf93692158e512d2"
+  },
+  "03-batch-media-generation-at-scale/01-batch-jobs.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.738626,
+    "ast_hash": "1fab50964fb9374904c72249a9a803f5",
+    "semantic_hash": "1fab50964fb9374904c72249a9a803f5"
+  },
+  "03-batch-media-generation-at-scale/02-spot-and-interruption.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386277,
+    "ast_hash": "37f802c0c5a88e709153dd6ffb2453a9",
+    "semantic_hash": "37f802c0c5a88e709153dd6ffb2453a9"
+  },
+  "03-batch-media-generation-at-scale/03-optimizing-cost.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.738629,
+    "ast_hash": "d50a54959bb2e1f0e47afcd68f8c1139",
+    "semantic_hash": "d50a54959bb2e1f0e47afcd68f8c1139"
+  },
+  "03-batch-media-generation-at-scale/04-run-limits.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386308,
+    "ast_hash": "305fdd8dfef514d086b2afa23dcb1974",
+    "semantic_hash": "305fdd8dfef514d086b2afa23dcb1974"
+  },
+  "03-batch-media-generation-at-scale/README.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386324,
+    "ast_hash": "8c5ed0cdf68f09dd87b685339e4e7138",
+    "semantic_hash": "8c5ed0cdf68f09dd87b685339e4e7138"
+  },
+  "04-evaluation-observability-production/01-evaluating-media-quality.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386339,
+    "ast_hash": "de8fc8b2679fcd8a19f581ebffb04e98",
+    "semantic_hash": "de8fc8b2679fcd8a19f581ebffb04e98"
+  },
+  "04-evaluation-observability-production/02-fine-tune-style.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386355,
+    "ast_hash": "9423d945a3a8bff726a2e606074f682c",
+    "semantic_hash": "9423d945a3a8bff726a2e606074f682c"
+  },
+  "04-evaluation-observability-production/03-tracing-mlflow.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386389,
+    "ast_hash": "c0bd075aef0725642158607a58f8064b",
+    "semantic_hash": "c0bd075aef0725642158607a58f8064b"
+  },
+  "04-evaluation-observability-production/04-production-readiness.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.7386403,
+    "ast_hash": "93917c3b7be7206e615c1ee851205406",
+    "semantic_hash": "93917c3b7be7206e615c1ee851205406"
+  },
+  "04-evaluation-observability-production/README.md": {
+    "mtime": 1796531330.033211,
+    "seen": 1796551163.738642,
+    "ast_hash": "e0d136ec5b5efcf5f3f753db6a017ddd",
+    "semantic_hash": "e0d136ec5b5efcf5f3f753db6a017ddd"
+  },
+  "README.md": {
+    "mtime": 1796531330.034211,
+    "seen": 1796551163.7386436,
+    "ast_hash": "856fa194d5b4f8ee38e64d32bf93f153",
+    "semantic_hash": "856fa194d5b4f8ee38e64d32bf93f153"
+  },
+  "cohorts/2026/README.md": {
+    "mtime": 1796531330.034211,
+    "seen": 1796551163.738645,
+    "ast_hash": "1d3148b62bbbff5be24119cb3f417d16",
+    "semantic_hash": "1d3148b62bbbff5be24119cb3f417d16"
+  },
+  "cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.md": {
+    "mtime": 1796531330.034211,
+    "seen": 1796551163.7386465,
+    "ast_hash": "06871a31f0995070e95f7d35cba943c7",
+    "semantic_hash": "06871a31f0995070e95f7d35cba943c7"
+  },
+  "cohorts/2026/homework/02-multi-agent-media-workflows/homework.md": {
+    "mtime": 1796531330.034211,
+    "seen": 1796551163.7386482,
+    "ast_hash": "2e08bd7382f7c8e9bbd40b817caf997b",
+    "semantic_hash": "2e08bd7382f7c8e9bbd40b817caf997b"
+  },
+  "cohorts/2026/homework/03-batch-media-generation-at-scale/homework.md": {
+    "mtime": 1796531330.035211,
+    "seen": 1796551163.7386496,
+    "ast_hash": "793b5e9438f54744b40266c18dd4c755",
+    "semantic_hash": "793b5e9438f54744b40266c18dd4c755"
+  },
+  "cohorts/2026/projects/capstone.md": {
+    "mtime": 1796531330.035211,
+    "seen": 1796551163.7386513,
+    "ast_hash": "5be3f96697961532680e7e5343998c0c",
+    "semantic_hash": "5be3f96697961532680e7e5343998c0c"
+  },
+  "examples/mediafactory/README.md": {
+    "mtime": 1796531330.035211,
+    "seen": 1796551163.738653,
+    "ast_hash": "06cf6aedc5174bfbe8549c3a3a88069e",
+    "semantic_hash": "06cf6aedc5174bfbe8549c3a3a88069e"
+  },
+  "examples/mediafactory/SPEC.md": {
+    "mtime": 1796531330.035211,
+    "seen": 1796551163.7386544,
+    "ast_hash": "3328dbd70395cbee7bc9b45756a867ff",
+    "semantic_hash": "3328dbd70395cbee7bc9b45756a867ff"
+  },
+  "learning-in-public.md": {
+    "mtime": 1796531330.080211,
+    "seen": 1796551163.738656,
+    "ast_hash": "72cb4f11ca569ecb877701c2ba0e48e4",
+    "semantic_hash": "72cb4f11ca569ecb877701c2ba0e48e4"
+  },
+  "projects/README.md": {
+    "mtime": 1796531330.080211,
+    "seen": 1796551163.7386575,
+    "ast_hash": "00c34ac7d06d29aa641342dd42e8462b",
+    "semantic_hash": "00c34ac7d06d29aa641342dd42e8462b"
+  },
+  "projects/proposal-template.md": {
+    "mtime": 1796531330.080211,
+    "seen": 1796551163.738659,
+    "ast_hash": "ecb280c2536b5292ee0809a87804c6b8",
+    "semantic_hash": "ecb280c2536b5292ee0809a87804c6b8"
+  },
+  "images/logos/nebius-academy-logo-dark.svg": {
+    "mtime": 1796531330.061211,
+    "seen": 1796551163.7386603,
+    "ast_hash": "fc6d320f2ee193534923a8bb9853ec94",
+    "semantic_hash": "fc6d320f2ee193534923a8bb9853ec94"
+  },
+  "images/logos/nebius-academy-logo-light.svg": {
+    "mtime": 1796531330.061211,
+    "seen": 1796551163.7386622,
+    "ast_hash": "b06e60259033e22d87a314e37f5ea4dd",
+    "semantic_hash": "b06e60259033e22d87a314e37f5ea4dd"
+  },
+  "images/logos/nebius-logo-color.svg": {
+    "mtime": 1796531330.061211,
+    "seen": 1796551163.7386634,
+    "ast_hash": "b5f7ff3a4c3e86d1ce4a9da415b0137b",
+    "semantic_hash": "b5f7ff3a4c3e86d1ce4a9da415b0137b"
+  },
+  "images/logos/nebius-logo-white.svg": {
+    "mtime": 1796531330.061211,
+    "seen": 1796551163.7386649,
+    "ast_hash": "8628fd50411673bc39811ac8b62bd883",
+    "semantic_hash": "8628fd50411673bc39811ac8b62bd883"
+  }
+}
